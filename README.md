@@ -1,8 +1,11 @@
-# 武夷山 · 九曲溪与天游峰
+# 武夷山 · 九曲溪与天游峰 ｜ Wuyi Mountains
 
-[在线游览](https://ironadd.github.io/wuyishan-3d/) · [下载 Blender、GLB 和渲染图](https://github.com/ironadd/wuyishan-3d/releases/latest/download/wuyishan-3d-models.zip) · [更多山岳](https://ironadd.github.io/)
+**[在线游览 · Live tour ↗](https://ironadd.github.io/wuyishan-3d/)**　·　[模型下载 · Blender + GLB](https://github.com/ironadd/wuyishan-3d/releases/latest/download/wuyishan-3d-models.zip)　·　[山河入境 · Explore China in 3D](https://ironadd.github.io/)
 
-![从九曲溪南岸望向玉女峰](docs/preview.jpg)
+沿九曲溪乘筏经过玉女峰，登上天游峰俯看来时的河湾。<br>
+[Drift along Nine-Bend Creek](https://ironadd.github.io/wuyishan-3d/#xingcun/walk/1/0) on a bamboo raft from Xingcun to the landing at Wuyi Palace. Climb to Tianyou Pavilion and pick out the bends you just passed.
+
+[![从九曲溪南岸望向玉女峰](docs/preview.jpg)](https://ironadd.github.io/wuyishan-3d/)
 
 从 [星村](https://ironadd.github.io/wuyishan-3d/#xingcun/walk/1/0) 坐上毛竹筏，沿九曲溪经过晒布岩、大藏峰和玉女峰，最后到达武夷宫码头。想俯瞰来时的水路，可以沿云窝的石径走到 [天游阁](https://ironadd.github.io/wuyishan-3d/#pavilion)。
 
@@ -44,3 +47,21 @@ blender -b --factory-startup -P tools/blender_scene.py -- --glb exports/wuyishan
 [国家林草局图文](https://www.forestry.gov.cn/c/www/lcdt/581151.jhtml) 和 [福建省政府资料](https://www.fujian.gov.cn/zwgk/ztzl/sxzygwzxsgzx/flsxkmh/202302/t20230224_6120288.htm) 用于比对景观与溪岸形态。地标位置参考 [Mapcarta](https://mapcarta.com/N1864142189) 和 [地标资料](https://mapcarta.com/N3677214600)，地图数据归 [OpenStreetMap 贡献者](https://www.openstreetmap.org/copyright) 所有。参考照片未打包进项目。
 
 原创代码和自制造型采用 [MIT](LICENSE)。Three.js 许可见 [THREE-LICENSE.txt](public/THREE-LICENSE.txt)。Copernicus DEM GLO-30 数据及衍生地形适用其[数据许可和署名要求](public/DATA.txt)，再分发时请一并保留说明。
+
+## 下一站 · Where to next?
+
+<table>
+<tr>
+<td align="center" width="33%"><a href="https://ironadd.github.io/longhushan-3d/"><img width="235" src="https://raw.githubusercontent.com/ironadd/ironadd.github.io/main/assets/longhushan.webp" alt="龙虎山 · Mount Longhu"><br><strong>龙虎山</strong><br><sub>Mount Longhu</sub></a><br><a href="https://github.com/ironadd/longhushan-3d">源码 · Code</a></td>
+<td align="center" width="33%"><a href="https://ironadd.github.io/danxiashan-3d/"><img width="235" src="https://raw.githubusercontent.com/ironadd/ironadd.github.io/main/assets/danxiashan.webp" alt="丹霞山 · Mount Danxia"><br><strong>丹霞山</strong><br><sub>Mount Danxia</sub></a><br><a href="https://github.com/ironadd/danxiashan-3d">源码 · Code</a></td>
+<td align="center" width="33%"><a href="https://ironadd.github.io/fujian-tulou-3d/"><img width="235" src="https://raw.githubusercontent.com/ironadd/ironadd.github.io/main/assets/tulou.webp" alt="福建土楼 · He’an Lou"><br><strong>福建土楼</strong><br><sub>He’an Lou</sub></a><br><a href="https://github.com/ironadd/fujian-tulou-3d">源码 · Code</a></td>
+</tr>
+</table>
+
+**[山河入境 · 数字中国 3D 山河](https://ironadd.github.io/)**　·　[查找游线 · Find a route](https://ironadd.github.io/#routes)　·　[系列索引 · All 35 projects](https://github.com/ironadd/ironadd.github.io)
+
+---
+
+**[访问统计说明 · Privacy](https://ironadd.github.io/privacy.html)**　官方演示页只按日期和项目汇总浏览次数，不设置统计 Cookie。自行部署的副本不会上报。
+
+The official demo counts page views by day and project. No analytics cookies. Self-hosted copies do not report.
